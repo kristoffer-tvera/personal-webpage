@@ -380,6 +380,22 @@
   font-size: 62px;
   transform: rotate(-10deg);
 }
+.project-art.has-icon,
+.coral .project-art.has-icon {
+  transform: none;
+}
+.project-icon {
+  width: 46%;
+  height: auto;
+  border-radius: 18%;
+  box-shadow: 0 10px 40px -12px #0006;
+  mix-blend-mode: normal;
+  transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.project-card:hover .project-icon,
+.project-card:focus-visible .project-icon {
+  transform: scale(1.06);
+}
 .project-art span {
   font:
     500 8px/1.5 "DM Sans",
@@ -489,6 +505,40 @@
 }
 .about-tags span::before {
   content: "+";
+  color: var(--acid);
+}
+.career {
+  list-style: none;
+  margin-top: 36px;
+  max-width: 540px;
+  border-top: 1px solid var(--line);
+}
+.career li {
+  display: grid;
+  grid-template-columns: 110px 1fr auto;
+  gap: 16px;
+  align-items: baseline;
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+.career-years {
+  font-size: 10px;
+  color: var(--muted);
+}
+.career-company {
+  color: #d9ddd2;
+}
+.career-role {
+  font-size: 10px;
+  color: var(--muted);
+}
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.project-link:hover {
   color: var(--acid);
 }
 .contact-section {
@@ -788,6 +838,13 @@
   }
   .about-copy p {
     font-size: 12px;
+  }
+  .career li {
+    grid-template-columns: 1fr auto;
+    gap: 4px 16px;
+  }
+  .career-years {
+    grid-column: 1 / -1;
   }
   .contact-section {
     padding-top: 25px;
